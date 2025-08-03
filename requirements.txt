@@ -1,0 +1,6 @@
+certifi
+g4f[all]
+pdfplumber
+pandas
+PyPDF2
+python-telegram-bot
